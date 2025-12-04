@@ -1,0 +1,18 @@
+The business problem is to predict the survival of passengers on the Titanic 
+using machine learning, based on features like passenger class, age, sex, and 
+fare
+ 
+Objective: Predict a binary outcome: survival (1) or non-survival (0) for each passenger.
+Data: A dataset containing information for each passenger, including features like Pclass (passenger class), 
+Sex, Age, Fare, and Embarked (port of embarkation).
+
+Business application: While this is a historical example, the same machine learning and data analysis 
+techniques can be applied by businesses to understand customer needs, satisfaction, and issues, 
+enabling data-driven decision-making.
+
+Key tasks:
+Perform exploratory data analysis (EDA) to understand the data and relationships between features and 
+survival.Preprocess the data, including handling missing values in columns like Age and Cabin.
+Build and compare different classification models to find the most effective one for predicting survival. 
+ 
+ 

@@ -1,0 +1,3 @@
+#I have collected the data from teh following url:
+
+https://raw.githubusercontent.com/datasciencedojo/datasets/refs/heads/master/titanic.csv
